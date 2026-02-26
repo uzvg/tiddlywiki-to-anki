@@ -1,0 +1,14 @@
+{
+    "name": "TiddlyWiki → Anki 单向同步",
+    "package": "tw_anki_sync",
+    "ankiweb_id": "",
+    "author": "",
+    "version": "1.0.0",
+    "description": "从 TiddlyWiki 单向同步 flashcard 到 Anki。",
+    "homepage": "",
+    "tags": "tiddlywiki sync flashcard",
+    "min_point_version": 50,
+    "max_point_version": -1,
+    "conflicts": [],
+    "mod": 0
+}
